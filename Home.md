@@ -1,7 +1,7 @@
 Welcome to the FM-APP wiki!
 
-| Backlog | Sprint | Doing | Done |
-|---|---|---|---|
-| mehere GPS Position auf der Page speichern. |   |   |   |
-|   | 2 | Upload auf Server für Testing |   |
-|   | 1 |   | Alphaversion programiert |
+# FM-APP
+
+## Aussehen der APP
+
+![Aussehen der Web-App](https://raw.githubusercontent.com/fernmelder/FM-APP/main/git-wiki-img/FM-APP%20Startseite.PNG)
